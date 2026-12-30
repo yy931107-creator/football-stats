@@ -1566,7 +1566,7 @@ function renderRanking(){
     return '<div class="rank-row'+(rank<=3?" top":"")+'"><span class="rank-no">'+rank+'</span>'+
       avatar(p,"ava-sm")+
       '<div class="rank-info"><div class="nm">'+esc(p.web)+badges(p)+'</div>'+
-      '<div class="meta">'+(m.meta?m.meta(p):crest(p.code,"crest-sm")+esc(p.team)+' · '+POS_ZH[p.pos]+' · '+(p.age!==null?p.age+" 歲":"年齡尚無資料")+' · '+(p.footZh||"慣用腳尚無資料")+' · '+p.min+' 分鐘')+'</div></div>'+
+      '<div class="meta">'+(m.meta?m.meta(p):crest(p.code,"crest-sm")+esc(p.team)+' · '+POS_ZH[p.pos]+' · '+(p.age!==null?p.age+" 歲":"年齡尚無資料"))+'</div></div>'+
       '<span class="rank-val">'+(m.fmt?m.fmt(v):fmt(v,m.dec))+'</span>'+
       '<button type="button" class="rank-add" data-rank-add="'+PLAYERS.indexOf(p)+'" aria-pressed="'+sel+'">'+
       (sel?"已加入":"加入對比")+'</button></div>';
